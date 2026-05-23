@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Senior Launcher</string>
+
+    <!-- MainActivity -->
+    <string name="hold_to_set">Hold 10s to set</string>
+    <string name="must_be_8_digits">Must be 8 digits to call</string>
+    <string name="phone_permission_required">Phone permission required</string>
+    <string name="close">CLOSE</string>
+    <string name="dialer_open_desc">Open Dialer</string>
+
+    <!-- CallActivity -->
+    <string name="unknown_caller">Unknown</string>
+    <string name="no_number">No Number</string>
+    <string name="speaker_on">SPEAKER: ON</string>
+    <string name="speaker_off">SPEAKER: OFF</string>
+    <string name="reject">REJECT</string>
+    <string name="hang_up">HANG UP</string>
+    <string name="answer">ANSWER</string>
+
+    <!-- SettingsActivity -->
+    <string name="settings_title">Set Home Screen Contacts</string>
+    <string name="open_system_contacts">OPEN SYSTEM CONTACTS</string>
+    <string name="view_call_history">VIEW CALL HISTORY</string>
+    <string name="save_exit">SAVE &amp; EXIT</string>
+    <string name="slot_label">Slot %1$d: %2$s</string>
+    <string name="empty_slot">Empty</string>
+    <string name="change">CHANGE</string>
+    <string name="clear">CLEAR</string>
+
+    <!-- CallLogActivity -->
+    <string name="call_history">Call History</string>
+    <string name="clear_all">CLEAR ALL</string>
+    <string name="back">BACK</string>
+    <string name="type_incoming">INCOMING</string>
+    <string name="type_outgoing">OUTGOING</string>
+    <string name="type_missed">MISSED</string>
+    <string name="type_rejected">REJECTED</string>
+    <string name="type_blocked">BLOCKED</string>
+    <string name="type_unknown">UNKNOWN</string>
+</resources>

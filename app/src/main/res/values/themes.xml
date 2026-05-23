@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SeniorLauncher" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- SeniorLauncher uses a high-visibility light theme by default. -->
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.SeniorLauncher" parent="Base.Theme.SeniorLauncher" />
+
+    <style name="DialButtonStyle" parent="Widget.Material3.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_rowWeight">1</item>
+        <item name="android:textSize">42sp</item>
+        <item name="android:autoSizeTextType">uniform</item>
+        <item name="android:autoSizeMinTextSize">20sp</item>
+        <item name="android:autoSizeMaxTextSize">42sp</item>
+        <item name="android:autoSizeStepGranularity">2sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="backgroundTint">@color/gray_light</item>
+        <item name="android:layout_margin">1dp</item>
+        <item name="cornerRadius">0dp</item>
+    </style>
+</resources>

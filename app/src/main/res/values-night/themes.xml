@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SeniorLauncher" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- SeniorLauncher uses a high-visibility light theme by default.
+             Specific dark mode customizations can be added here if needed. -->
+    </style>
+</resources>

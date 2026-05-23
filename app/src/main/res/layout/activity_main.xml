@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fitsSystemWindows="true">
+
+    <!-- Contact Grid Section -->
+    <GridView
+        android:id="@+id/contact_grid"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:numColumns="2"
+        android:verticalSpacing="0dp"
+        android:horizontalSpacing="0dp"
+        android:padding="0dp"
+        android:scrollbars="none"
+        android:listSelector="@android:color/transparent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/bottom_bar"
+        app:layout_constraintVertical_weight="3" />
+
+    <!-- Bottom Bar -->
+    <LinearLayout
+        android:id="@+id/bottom_bar"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="horizontal"
+        android:background="@color/white"
+        android:padding="4dp"
+        app:layout_constraintTop_toBottomOf="@+id/contact_grid"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_weight="1">
+
+        <ImageButton
+            android:id="@+id/dialer_toggle"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:backgroundTint="@color/green_dark"
+            android:src="@drawable/ic_dialpad"
+            android:scaleType="centerInside"
+            android:padding="16dp"
+            app:tint="@color/white"
+            android:contentDescription="@string/dialer_open_desc" />
+
+    </LinearLayout>
+
+    <!-- Dial Pad Overlay (Hidden by default) -->
+    <LinearLayout
+        android:id="@+id/dial_pad_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/black"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:clickable="true"
+        android:focusable="true">
+
+        <!-- Display Area -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@color/white"
+            android:padding="8dp"
+            android:layout_margin="12dp"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/dial_number_display"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text=""
+                android:textColor="@color/black"
+                android:textSize="48sp"
+                android:autoSizeTextType="uniform"
+                android:autoSizeMinTextSize="24sp"
+                android:autoSizeMaxTextSize="48sp"
+                android:autoSizeStepGranularity="2sp"
+                android:textStyle="bold"
+                android:maxLines="1" />
+
+            <ImageButton
+                android:id="@+id/dial_delete_button"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:src="@drawable/ic_backspace"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:scaleType="centerInside" />
+        </LinearLayout>
+
+        <GridLayout
+            android:id="@+id/dial_grid"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:columnCount="3"
+            android:rowCount="4"
+            android:padding="8dp">
+
+            <Button android:text="1" style="@style/DialButtonStyle" />
+            <Button android:text="2" style="@style/DialButtonStyle" />
+            <Button android:text="3" style="@style/DialButtonStyle" />
+            <Button android:text="4" style="@style/DialButtonStyle" />
+            <Button android:text="5" style="@style/DialButtonStyle" />
+            <Button android:text="6" style="@style/DialButtonStyle" />
+            <Button android:text="7" style="@style/DialButtonStyle" />
+            <Button android:text="8" style="@style/DialButtonStyle" />
+            <Button android:text="9" style="@style/DialButtonStyle" />
+            <!-- Empty Space -->
+            <Space android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" />
+            <Button android:text="0" style="@style/DialButtonStyle" />
+            <!-- Empty Space -->
+            <Space android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" />
+
+        </GridLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:orientation="horizontal"
+            android:padding="8dp">
+
+            <Button
+                android:id="@+id/dial_back_button"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="@string/close"
+                android:backgroundTint="@color/red"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:autoSizeTextType="uniform"
+                android:textStyle="bold"
+                android:layout_margin="4dp" />
+
+            <ImageButton
+                android:id="@+id/dial_call_button"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:src="@drawable/ic_call"
+                android:backgroundTint="@color/green_dark"
+                android:scaleType="centerInside"
+                android:layout_margin="4dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

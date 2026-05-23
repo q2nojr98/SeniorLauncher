@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/white"
+    android:fitsSystemWindows="true">
+
+    <TextView
+        android:id="@+id/settings_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/settings_title"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_marginBottom="16dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/slots_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <!-- Slots will be added or referenced here -->
+            <include layout="@layout/item_setting_slot" android:id="@+id/slot_0" />
+            <include layout="@layout/item_setting_slot" android:id="@+id/slot_1" />
+            <include layout="@layout/item_setting_slot" android:id="@+id/slot_2" />
+            <include layout="@layout/item_setting_slot" android:id="@+id/slot_3" />
+            <include layout="@layout/item_setting_slot" android:id="@+id/slot_4" />
+            <include layout="@layout/item_setting_slot" android:id="@+id/slot_5" />
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/open_contacts_app_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/open_system_contacts"
+        android:textSize="14sp"
+        android:backgroundTint="#888888"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/btn_view_call_history"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="@string/view_call_history"
+        android:textSize="18sp"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/save_exit_button"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="@string/save_exit"
+        android:textSize="18sp"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>
